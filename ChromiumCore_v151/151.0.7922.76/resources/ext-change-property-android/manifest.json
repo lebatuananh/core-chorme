@@ -1,0 +1,15 @@
+{
+    "name": "GPM Change property Android",
+    "description": "",
+    "version": "1.0",
+    "content_scripts": [
+      {
+        "matches": ["<all_urls>", "*://*/*"],
+        "all_frames": true,
+        "js": ["content-script.js"],
+        "run_at": "document_start"
+      }
+    ],
+    "manifest_version": 2,
+    "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2DLcqMUfQa1he/Zy01Wck4mt/lAy16ebiRQTR9g4acOeh7OSUw8DcIKiQb03DP+Xdiz4uBcDu+xO28l8gBgidnRxAEFooM9/SSfI0Dme4i+4ixa+JN3L7K5xeKB5jUFC1wnpzjzv/IeIjAwh+icIpJYLxcivTmc/E+GwTYxC7XptwJSzAFnYUb/IwK/3d0F4N5fBFEni8n0+v/BlYHlEquJWQyknshDvhpxNSC36GwWWwh+Fg6l4i9KRMCcyD7X0Q0LE94NHf38klxcaJVdRCgoXMmZIWkO61OkL2Y6vE9pLbcG0w789i3YJsHTLa7tU1tBeQXAZFsIElS7nO6DG+QIDAQAB"
+  }

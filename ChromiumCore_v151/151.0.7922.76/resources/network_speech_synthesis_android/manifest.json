@@ -1,0 +1,121 @@
+{
+  "background": {
+    "scripts": [
+      "tts_extension.js"
+    ],
+    "persistent": false
+  },
+  "description": "Component extension providing speech via the Google network text-to-speech service.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA8GSbNUMGygqQTNDMFGIjZNcwXsHLzkNkHjWbuY37PbNdSDZ4VqlVjzbWqODSe+MjELdv5Keb51IdytnoGYXBMyqKmWpUrg+RnKvQ5ibWr4MW9pyIceOIdp9GrzC1WZGgTmZismYR3AjaIpufZ7xDdQQv+XrghPWCkdVqLN+qZDA1HU+DURznkMICiDDSH2sU0egm9UbWfS218bZqzKeQDiC3OnTPlaxcbJtKUuupIm5knjze3Wo9Ae9poTDMzKgchg0VlFCv3uqox+wlD8sjXBoyBCCK9HpImdVAF1a7jpdgiUHpPeV/26oYzM9/grltwNR3bzECQgSpyXp0eyoegwIDAQAB",
+  "manifest_version": 2,
+  "name": "Google Network Speech Windows",
+  "permissions": [
+    "systemPrivate",
+    "ttsEngine",
+    "https://www.google.com/"
+  ],
+  "tts_engine": {
+    "voices": [
+      {
+        "lang": "de_DE",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Đức Đức"
+      },
+      {
+        "lang": "en_GB",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Anh Vương quốc Anh"
+      },
+      {
+        "lang": "en_US",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Anh Hoa Kỳ"
+      },
+      {
+        "lang": "es_ES",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Tây Ban Nha Tây Ban Nha"
+      },
+      {
+        "lang": "es_MX",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Tây Ban Nha Mexico"
+      },
+      {
+        "lang": "fr_FR",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Pháp Pháp"
+      },
+      {
+        "lang": "it_IT",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Italy Italy"
+      },
+      {
+        "lang": "pt_BR",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Bồ Đào Nha Brazil"
+      },
+      {
+        "lang": "ru_RU",
+        "gender": "female",
+        "event_types": [
+          "start",
+          "end",
+          "error"
+        ],
+        "remote": false,
+        "voice_name": "Tiếng Nga Nga"
+      }
+    ]
+  },
+  "version": "1.0"
+}
